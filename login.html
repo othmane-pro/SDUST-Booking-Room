@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Log in - SDUST Study Room Booking</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Static prototype: this file has no server behind it. The working site is the Java web app on Tomcat. -->
+    <p style="margin:0;padding:10px 16px;background:#C9A14A;color:#062C52;font:600 14px/1.4 Arial,sans-serif;text-align:center">
+      This is the static HTML prototype: log in, register and booking do not work here.
+      Open the working site on Tomcat:
+      <a href="http://localhost:8080/study-room-booking/" style="color:#062C52">http://localhost:8080/study-room-booking/</a>
+    </p>
+    <!-- top utility bar -->
+    <div class="topbar">
+      <div class="wrap">
+        <span
+          >Shandong University of Science and Technology · Library &amp; Study
+          Space Services</span
+        >
+        <span class="links"
+          ><a href="#">Help</a><a href="#">Contact</a><a href="#">中文</a></span
+        >
+      </div>
+    </div>
+
+    <!-- brand header -->
+    <div class="brand">
+      <div class="wrap">
+        <a class="brand-left" href="index.html">
+          <img src="images/sdust-emblem.png" alt="SDUST emblem" />
+          <div>
+            <div class="brand-title">山东科技大学 自习室预约</div>
+            <div class="brand-sub">SDUST Study Room Booking System</div>
+          </div>
+        </a>
+        <form class="brand-right" action="rooms.html" method="get">
+          <input
+            type="text"
+            name="q"
+            placeholder="Search rooms, e.g. A102"
+          /><button class="btn small" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- main navigation -->
+    <nav class="mainnav">
+      <div class="wrap">
+        <a href="index.html">Home</a><a href="rooms.html">Browse Rooms</a
+        ><a href="booking.html">Book a Room</a
+        ><a href="my-bookings.html">My Bookings</a
+        ><a href="login.html" class="right active">Log in</a>
+      </div>
+    </nav>
+
+    <div class="login-wrap">
+      <div class="login-art">
+        <div class="txt">
+          <img src="images/sdust-emblem.png" alt="SDUST emblem" />
+          <h2>Welcome to SDUST Study Room Booking</h2>
+          <p>Log in with your campus account to book and manage study rooms.</p>
+        </div>
+      </div>
+      <div class="login-box">
+        <form class="form" action="#" method="post">
+          <div class="tabs">
+            <label
+              ><input type="radio" name="role" value="student" checked /><span
+                >Student</span
+              ></label
+            >
+            <label
+              ><input type="radio" name="role" value="admin" /><span
+                >Administrator</span
+              ></label
+            >
+          </div>
+          <label for="sid">Student / Staff ID</label
+          ><input
+            type="text"
+            id="sid"
+            name="sid"
+            placeholder="e.g. 202301010101"
+            required
+          />
+          <label for="pwd">Password</label
+          ><input type="password" id="pwd" name="pwd" required />
+          <label class="check"
+            ><input type="checkbox" name="remember" /> Remember me for 7
+            days</label
+          >
+          <button class="btn block" type="submit">Log in</button>
+          <p class="hint">
+            Forgot your password? Contact the Study Space Service Desk.
+          </p>
+        </form>
+      </div>
+    </div>
+
+    <footer>
+      <div class="wrap fcols">
+        <div>
+          <div class="fbrand">
+            <img src="images/sdust-emblem.png" alt="" /><b
+              >SDUST Study Room Booking</b
+            >
+          </div>
+          <p>
+            An online system for students to find and reserve study rooms across
+            campus, by the hour.
+          </p>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul>
+            <li><a href="rooms.html">Browse rooms</a></li>
+            <li><a href="booking.html">Book a room</a></li>
+            <li><a href="my-bookings.html">My bookings</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Help</h4>
+          <ul>
+            <li><a href="index.html#rules">Booking rules</a></li>
+            <li><a href="index.html#notices">Notices</a></li>
+            <li><a href="login.html">Admin login</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li>Study Space Service Desk, Library 1F</li>
+            <li>Open daily 08:00 - 22:00</li>
+            <li>Qingdao, Shandong, China</li>
+          </ul>
+        </div>
+      </div>
+      <div class="copy">
+        © 2026 SDUST Study Room Booking · Web Application Course Final Project
+      </div>
+    </footer>
+  </body>
+</html>

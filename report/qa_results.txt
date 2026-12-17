@@ -1,0 +1,134 @@
+PASS [guest] page opens: /home
+PASS [guest] page opens: /debug
+PASS [guest] page opens: /rooms
+PASS [guest] page opens: /bookings
+PASS [guest] page opens: /login
+PASS [guest] page opens: /register
+PASS [guest] page opens: /rooms?type=group
+PASS [guest] page opens: /room?id=A102
+PASS [guest] page opens: /room?id=A101
+PASS [guest] page opens: /room?id=D301
+PASS [guest] page opens: /room?id=B201
+PASS [guest] page opens: /room?id=A205
+PASS [guest] page opens: /room?id=B202
+PASS [guest] page opens: /room?id=C105
+PASS [guest] page opens: /room?id=C210
+PASS [guest] page opens: /login?next=%2fstudy-room-booking%2froom%3fid%3dA102
+PASS [guest] page opens: /login?next=%2fstudy-room-booking%2froom%3fid%3dA101
+PASS [guest] page opens: /login?next=%2fstudy-room-booking%2froom%3fid%3dD301
+PASS [guest] page opens: /login?next=%2fstudy-room-booking%2froom%3fid%3dB201
+PASS [guest] page opens: /login?next=%2fstudy-room-booking%2froom%3fid%3dA205
+PASS [guest] page opens: /login?next=%2fstudy-room-booking%2froom%3fid%3dB202
+PASS [guest] page opens: /login?next=%2fstudy-room-booking%2froom%3fid%3dC105
+PASS [guest] page opens: /login?next=%2fstudy-room-booking%2froom%3fid%3dC210
+PASS [guest] no 5xx responses while browsing
+PASS Register link opens the register page
+PASS Register with bad input is blocked in the browser
+PASS Register with a bad ID is refused by the server with a message
+PASS Register a new account logs the user in
+PASS Register shows a success message
+PASS Log out works (Log in link is back)
+PASS Log out shows a message
+PASS Registering the same ID again is refused with a message
+PASS Log in link opens the login page
+PASS Wrong password is refused with a message
+PASS Wrong password does not log in
+PASS Correct password logs in
+PASS Remember me sets the rememberUser cookie
+PASS Login page fills in the remembered ID
+PASS Log in again
+PASS Header search finds room A102
+PASS Search shows at least one room card
+PASS Home search box with no filters shows rooms
+PASS Rooms page lists all rooms
+PASS Type filter 'Group room' shows only group rooms
+PASS People filter shows only rooms for 10+
+PASS Sort by price works
+PASS Search with no result shows a message, not a blank page
+PASS 'Details & book' opens the room page
+PASS Hour grid is drawn by jQuery AJAX
+PASS Availability JSON lists free hours
+PASS Live check says the slot is free
+PASS Book now saves the booking and shows a message
+PASS New booking appears in My Bookings
+PASS Live check warns the slot is already booked
+PASS Booking the same slot again is refused
+PASS Refusal shows a clear message
+PASS Add to cart puts the slot in the cart
+PASS Confirming the cart saves the bookings
+PASS My Bookings lists the upcoming bookings with Cancel buttons
+PASS Cancel a booking shows a message
+PASS Cancelled booking no longer cancellable
+PASS Unknown room id shows the 404 page
+PASS Stale lastRoom cookie is removed ('Book a Room' no longer leads to a 404)
+PASS Student opening /admin gets 403
+PASS Admin can log in
+PASS Admin page opens with the room form
+PASS [admin] page opens: /home
+PASS [admin] page opens: /debug
+PASS [admin] page opens: /rooms
+PASS [admin] page opens: /bookings
+PASS [admin] page opens: /admin
+PASS [admin] page opens: /rooms?type=group
+PASS [admin] page opens: /room?id=A102
+PASS [admin] page opens: /room?id=C105
+PASS [admin] page opens: /room?id=A101
+PASS [admin] page opens: /room?id=D301
+PASS [admin] page opens: /register
+PASS [admin] page opens: /login
+PASS [admin] page opens: /room?id=A205
+PASS [admin] page opens: /room?id=B201
+PASS [admin] page opens: /room?id=B202
+PASS [admin] page opens: /room?id=C210
+PASS [admin] page opens: /admin?edit=A101
+PASS [admin] page opens: /admin?edit=A102
+PASS [admin] page opens: /admin?edit=A205
+PASS [admin] page opens: /admin?edit=D301
+PASS [admin] page opens: /admin?edit=B201
+PASS [admin] page opens: /admin?edit=B202
+PASS [admin] page opens: /admin?edit=C105
+PASS [admin] page opens: /admin?edit=C210
+PASS Admin adds a room and sees a message
+PASS Admin edits a room and sees a message
+PASS Edited room shows on its page
+PASS Admin logs out
+PASS Pages load jQuery 4.1.0
+PASS Exactly one jQuery file on the page
+PASS Dark theme switch works and sets the theme cookie
+PASS Theme switch returns to the same page
+PASS Light theme switch works
+PASS Clicking a gallery photo opens the jQuery lightbox
+PASS Lightbox 'next' shows another photo
+PASS Esc closes the lightbox
+PASS Debug page AJAX button '400' shows HTTP 400
+PASS Debug page AJAX button '404 (unknown room)' shows HTTP 404
+PASS Debug page AJAX button '405' shows HTTP 405
+PASS Debug page AJAX button '200' shows HTTP 200
+PASS Debug page lists the request headers
+PASS Phone width hides the menu links
+PASS Phone menu button opens the menu
+PASS Log in shows a welcome message
+PASS Flash message close button hides it
+PASS Booking history filter shows only cancelled bookings
+PASS [student] page opens: /home
+PASS [student] page opens: /debug
+PASS [student] page opens: /rooms
+PASS [student] page opens: /room?id=Q884
+PASS [student] page opens: /bookings
+PASS [student] page opens: /rooms?type=group
+PASS [student] page opens: /room?id=A102
+PASS [student] page opens: /room?id=C105
+PASS [student] page opens: /room?id=A101
+PASS [student] page opens: /room?id=D301
+PASS [student] page opens: /register
+PASS [student] page opens: /login
+PASS [student] page opens: /room?id=A205
+PASS [student] page opens: /room?id=B201
+PASS [student] page opens: /room?id=B202
+PASS [student] page opens: /room?id=C210
+PASS No JavaScript errors in the console
+PASS No 5xx responses during the whole test
+PASS No unexpected 404 responses
+
+131 passed, 0 failed
+{"newuser": "209912858715", "newroom": "Q884"}

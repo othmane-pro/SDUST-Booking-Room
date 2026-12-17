@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Browse Rooms - SDUST Study Room Booking</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Static prototype: this file has no server behind it. The working site is the Java web app on Tomcat. -->
+    <p style="margin:0;padding:10px 16px;background:#C9A14A;color:#062C52;font:600 14px/1.4 Arial,sans-serif;text-align:center">
+      This is the static HTML prototype: log in, register and booking do not work here.
+      Open the working site on Tomcat:
+      <a href="http://localhost:8080/study-room-booking/" style="color:#062C52">http://localhost:8080/study-room-booking/</a>
+    </p>
+    <!-- top utility bar -->
+    <div class="topbar">
+      <div class="wrap">
+        <span
+          >Shandong University of Science and Technology · Library &amp; Study
+          Space Services</span
+        >
+        <span class="links"
+          ><a href="#">Help</a><a href="#">Contact</a><a href="#">中文</a></span
+        >
+      </div>
+    </div>
+
+    <!-- brand header -->
+    <div class="brand">
+      <div class="wrap">
+        <a class="brand-left" href="index.html">
+          <img src="images/sdust-emblem.png" alt="SDUST emblem" />
+          <div>
+            <div class="brand-title">山东科技大学 自习室预约</div>
+            <div class="brand-sub">SDUST Study Room Booking System</div>
+          </div>
+        </a>
+        <form class="brand-right" action="rooms.html" method="get">
+          <input
+            type="text"
+            name="q"
+            placeholder="Search rooms, e.g. A102"
+          /><button class="btn small" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- main navigation -->
+    <nav class="mainnav">
+      <div class="wrap">
+        <a href="index.html">Home</a
+        ><a href="rooms.html" class="active">Browse Rooms</a
+        ><a href="booking.html">Book a Room</a
+        ><a href="my-bookings.html">My Bookings</a
+        ><a href="login.html" class="right">Log in</a>
+      </div>
+    </nav>
+
+    <div class="page-banner rooms">
+      <div class="wrap">
+        <div class="crumb"><a href="index.html">Home</a> &gt; Browse Rooms</div>
+        <h1>Browse Rooms</h1>
+      </div>
+    </div>
+    <section>
+      <div class="wrap layout">
+        <form class="filter form" action="rooms.html" method="get">
+          <h3>Filter rooms</h3>
+          <h4>Date</h4>
+          <input type="date" name="date" />
+          <h4>Building</h4>
+          <select name="building">
+            <option>All buildings</option>
+            <option>Library</option>
+            <option>Teaching Building B</option>
+            <option>Teaching Building C</option>
+          </select>
+          <h4>Room type</h4>
+          <label class="check"
+            ><input type="checkbox" name="type" value="booth" /> Quiet
+            booth</label
+          >
+          <label class="check"
+            ><input type="checkbox" name="type" value="group" /> Group
+            room</label
+          >
+          <label class="check"
+            ><input type="checkbox" name="type" value="seminar" /> Seminar
+            room</label
+          >
+          <h4>Facilities</h4>
+          <label class="check"
+            ><input type="checkbox" name="f" value="projector" />
+            Projector</label
+          >
+          <label class="check"
+            ><input type="checkbox" name="f" value="whiteboard" />
+            Whiteboard</label
+          >
+          <label class="check"
+            ><input type="checkbox" name="f" value="quiet" /> Quiet zone</label
+          >
+          <h4>Max price per hour</h4>
+          <select name="price">
+            <option>Any</option>
+            <option>Under ¥15</option>
+            <option>Under ¥30</option>
+            <option>Under ¥60</option>
+          </select>
+          <button class="btn block" type="submit">Apply filters</button>
+        </form>
+        <div>
+          <div class="toolbar">
+            <span>Showing <b>6</b> rooms</span>
+            <label
+              >Sort by
+              <select>
+                <option>Most popular</option>
+                <option>Price: low to high</option>
+                <option>Capacity</option>
+              </select></label
+            >
+          </div>
+          <div class="grid">
+            <div class="card">
+              <div class="thumb">
+                <span class="status">Available</span
+                ><span class="type">Booth</span>
+              </div>
+              <div class="body">
+                <h3>Quiet Booth A101</h3>
+                <div class="meta">📍 Library, 1F<br />👥 8 m² · 1-2 people</div>
+                <div class="features">
+                  <span>Wi-Fi</span><span>Sockets</span><span>Quiet zone</span>
+                </div>
+                <div class="foot">
+                  <div class="price">¥12 <span>/ hour</span></div>
+                  <a class="btn small" href="booking.html">Book</a>
+                </div>
+              </div>
+            </div>
+            <div class="card">
+              <div class="thumb t2">
+                <span class="status">Available</span
+                ><span class="type">Group</span>
+              </div>
+              <div class="body">
+                <h3>Group Room A102</h3>
+                <div class="meta">
+                  📍 Library, 1F<br />👥 16 m² · up to 6 people
+                </div>
+                <div class="features">
+                  <span>Whiteboard</span><span>Projector</span
+                  ><span>Wi-Fi</span>
+                </div>
+                <div class="foot">
+                  <div class="price">¥28 <span>/ hour</span></div>
+                  <a class="btn small" href="booking.html">Book</a>
+                </div>
+              </div>
+            </div>
+            <div class="card">
+              <div class="thumb t3">
+                <span class="status busy">Fully booked today</span
+                ><span class="type">Seminar</span>
+              </div>
+              <div class="body">
+                <h3>Seminar Room B201</h3>
+                <div class="meta">
+                  📍 Teaching Building B, 2F<br />👥 30 m² · up to 12 people
+                </div>
+                <div class="features">
+                  <span>Projector</span><span>Video call</span><span>A/C</span>
+                </div>
+                <div class="foot">
+                  <div class="price">¥55 <span>/ hour</span></div>
+                  <a class="btn small" href="booking.html">Book</a>
+                </div>
+              </div>
+            </div>
+            <div class="card">
+              <div class="thumb t4">
+                <span class="status">Available</span
+                ><span class="type">Booth</span>
+              </div>
+              <div class="body">
+                <h3>Focus Pod B202</h3>
+                <div class="meta">
+                  📍 Teaching Building B, 2F<br />👥 5 m² · 1 person
+                </div>
+                <div class="features">
+                  <span>Desk lamp</span><span>Sockets</span>
+                </div>
+                <div class="foot">
+                  <div class="price">¥8 <span>/ hour</span></div>
+                  <a class="btn small" href="booking.html">Book</a>
+                </div>
+              </div>
+            </div>
+            <div class="card">
+              <div class="thumb t5">
+                <span class="status">Available</span
+                ><span class="type">Group</span>
+              </div>
+              <div class="body">
+                <h3>Discussion Room C105</h3>
+                <div class="meta">
+                  📍 Teaching Building C, 1F<br />👥 20 m² · up to 8 people
+                </div>
+                <div class="features">
+                  <span>Whiteboard</span><span>TV screen</span>
+                </div>
+                <div class="foot">
+                  <div class="price">¥32 <span>/ hour</span></div>
+                  <a class="btn small" href="booking.html">Book</a>
+                </div>
+              </div>
+            </div>
+            <div class="card">
+              <div class="thumb t6">
+                <span class="status busy">Fully booked today</span
+                ><span class="type">Booth</span>
+              </div>
+              <div class="body">
+                <h3>Silent Study D301</h3>
+                <div class="meta">
+                  📍 Library, 3F<br />👥 10 m² · 1-2 people
+                </div>
+                <div class="features">
+                  <span>Quiet zone</span><span>Wi-Fi</span>
+                </div>
+                <div class="foot">
+                  <div class="price">¥10 <span>/ hour</span></div>
+                  <a class="btn small" href="booking.html">Book</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="wrap fcols">
+        <div>
+          <div class="fbrand">
+            <img src="images/sdust-emblem.png" alt="" /><b
+              >SDUST Study Room Booking</b
+            >
+          </div>
+          <p>
+            An online system for students to find and reserve study rooms across
+            campus, by the hour.
+          </p>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul>
+            <li><a href="rooms.html">Browse rooms</a></li>
+            <li><a href="booking.html">Book a room</a></li>
+            <li><a href="my-bookings.html">My bookings</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Help</h4>
+          <ul>
+            <li><a href="index.html#rules">Booking rules</a></li>
+            <li><a href="index.html#notices">Notices</a></li>
+            <li><a href="login.html">Admin login</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li>Study Space Service Desk, Library 1F</li>
+            <li>Open daily 08:00 - 22:00</li>
+            <li>Qingdao, Shandong, China</li>
+          </ul>
+        </div>
+      </div>
+      <div class="copy">
+        © 2026 SDUST Study Room Booking · Web Application Course Final Project
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book a Room - SDUST Study Room Booking</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Static prototype: this file has no server behind it. The working site is the Java web app on Tomcat. -->
+    <p style="margin:0;padding:10px 16px;background:#C9A14A;color:#062C52;font:600 14px/1.4 Arial,sans-serif;text-align:center">
+      This is the static HTML prototype: log in, register and booking do not work here.
+      Open the working site on Tomcat:
+      <a href="http://localhost:8080/study-room-booking/" style="color:#062C52">http://localhost:8080/study-room-booking/</a>
+    </p>
+    <!-- top utility bar -->
+    <div class="topbar">
+      <div class="wrap">
+        <span
+          >Shandong University of Science and Technology · Library &amp; Study
+          Space Services</span
+        >
+        <span class="links"
+          ><a href="#">Help</a><a href="#">Contact</a><a href="#">中文</a></span
+        >
+      </div>
+    </div>
+
+    <!-- brand header -->
+    <div class="brand">
+      <div class="wrap">
+        <a class="brand-left" href="index.html">
+          <img src="images/sdust-emblem.png" alt="SDUST emblem" />
+          <div>
+            <div class="brand-title">山东科技大学 自习室预约</div>
+            <div class="brand-sub">SDUST Study Room Booking System</div>
+          </div>
+        </a>
+        <form class="brand-right" action="rooms.html" method="get">
+          <input
+            type="text"
+            name="q"
+            placeholder="Search rooms, e.g. A102"
+          /><button class="btn small" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- main navigation -->
+    <nav class="mainnav">
+      <div class="wrap">
+        <a href="index.html">Home</a><a href="rooms.html">Browse Rooms</a
+        ><a href="booking.html" class="active">Book a Room</a
+        ><a href="my-bookings.html">My Bookings</a
+        ><a href="login.html" class="right">Log in</a>
+      </div>
+    </nav>
+
+    <div class="page-banner booking">
+      <div class="wrap">
+        <div class="crumb">
+          <a href="index.html">Home</a> &gt;
+          <a href="rooms.html">Browse Rooms</a> &gt; Group Room A102
+        </div>
+        <h1>Group Room A102</h1>
+      </div>
+    </div>
+    <section>
+      <div class="wrap two">
+        <div class="info">
+          <div class="gallery">
+            <div class="g1"></div>
+            <div class="g2"></div>
+            <div class="g3"></div>
+          </div>
+          <h2>Group Room A102</h2>
+          <p class="meta">📍 Library, 1F · 👥 up to 6 people · 16 m²</p>
+          <h3>About this room</h3>
+          <p>
+            A bright discussion room next to the library reading hall, suitable
+            for group study, project meetings and presentation practice.
+          </p>
+          <h3>Facilities</h3>
+          <ul class="amen">
+            <li>Whiteboard</li>
+            <li>Projector</li>
+            <li>Wi-Fi</li>
+            <li>Power sockets</li>
+            <li>Air conditioning</li>
+            <li>Door lock</li>
+          </ul>
+          <h3>Today's availability</h3>
+          <div class="slots">
+            <span>8:00</span><span>9:00</span><span class="taken">10:00</span
+            ><span class="taken">11:00</span><span>12:00</span><span>13:00</span
+            ><span>14:00</span><span class="taken">15:00</span><span>16:00</span
+            ><span>17:00</span><span>18:00</span><span class="taken">19:00</span
+            ><span>20:00</span><span>21:00</span>
+          </div>
+          <p class="legend">Crossed-out times are already booked.</p>
+          <h3>Opening hours and price</h3>
+          <table class="data">
+            <thead>
+              <tr>
+                <th>Day</th>
+                <th>Hours</th>
+                <th>Price</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Monday - Friday</td>
+                <td>08:00 - 22:00</td>
+                <td>¥28 / hour</td>
+              </tr>
+              <tr>
+                <td>Saturday - Sunday</td>
+                <td>09:00 - 20:00</td>
+                <td>¥32 / hour</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <form class="panel form" action="#" method="post">
+          <h3>Book this room</h3>
+          <div class="price">¥28 <span>/ hour</span></div>
+          <label for="date">Date</label
+          ><input type="date" id="date" name="date" required />
+          <div class="row">
+            <div>
+              <label for="start">Start time</label
+              ><input type="time" id="start" name="start" required />
+            </div>
+            <div>
+              <label for="hours">Duration</label
+              ><select id="hours" name="hours">
+                <option value="1">1 hour</option>
+                <option value="2">2 hours</option>
+                <option value="3">3 hours</option>
+                <option value="4">4 hours</option>
+              </select>
+            </div>
+          </div>
+          <label for="people">Number of people</label
+          ><input
+            type="number"
+            id="people"
+            name="people"
+            min="1"
+            max="6"
+            value="1"
+          />
+          <label for="purpose">Purpose</label
+          ><select id="purpose" name="purpose">
+            <option>Self study</option>
+            <option>Group discussion</option>
+            <option>Project meeting</option>
+            <option>Presentation practice</option>
+          </select>
+          <label for="note">Note (optional)</label
+          ><textarea id="note" name="note" rows="2"></textarea>
+          <div class="summary">
+            <div><span>¥28 × 1 hour</span><span>¥28</span></div>
+            <div class="total"><span>Total</span><span>¥28</span></div>
+          </div>
+          <label class="check"
+            ><input type="checkbox" name="agree" required /> I agree to the
+            booking rules</label
+          >
+          <button class="btn gold block" type="submit">Confirm booking</button>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <div class="wrap fcols">
+        <div>
+          <div class="fbrand">
+            <img src="images/sdust-emblem.png" alt="" /><b
+              >SDUST Study Room Booking</b
+            >
+          </div>
+          <p>
+            An online system for students to find and reserve study rooms across
+            campus, by the hour.
+          </p>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul>
+            <li><a href="rooms.html">Browse rooms</a></li>
+            <li><a href="booking.html">Book a room</a></li>
+            <li><a href="my-bookings.html">My bookings</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Help</h4>
+          <ul>
+            <li><a href="index.html#rules">Booking rules</a></li>
+            <li><a href="index.html#notices">Notices</a></li>
+            <li><a href="login.html">Admin login</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li>Study Space Service Desk, Library 1F</li>
+            <li>Open daily 08:00 - 22:00</li>
+            <li>Qingdao, Shandong, China</li>
+          </ul>
+        </div>
+      </div>
+      <div class="copy">
+        © 2026 SDUST Study Room Booking · Web Application Course Final Project
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,5 @@
+username,passwordHash,fullName,email,role
+admin,bf6b5bdb74c79ece9fc0ad0ac9fb0359f9555d4f35a83b2e6ec69ae99e09603d,Library Admin,studyspace@sdust.edu.cn,admin
+202301010101,1f1095b06414ea0d4c85adaf85c1da2e5c8a993ae77e682391de2cb0d3d479b1,Li Wei,liwei@stu.sdust.edu.cn,student
+202301010102,d81171faebbeb47df0d8c8933e1b51dcbd69f212439cf22a09d61e2837b71e47,Zhang Min,zhangmin@stu.sdust.edu.cn,student
+202301010103,562679c9faea94947b7c33e9d08e03890b004856d852b724dd8b54eb97eedb1d,Wang Fang,wangfang@stu.sdust.edu.cn,student

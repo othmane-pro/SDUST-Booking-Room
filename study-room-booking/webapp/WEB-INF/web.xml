@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Deployment descriptor (Jakarta EE 10 / Servlet 6.0, Tomcat 10.1).
+  The servlets are registered with @WebServlet annotations in their classes;
+  the filter, session settings, welcome file and error pages are configured here,
+  so the project shows both ways of configuring a web application.
+-->
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+         version="6.0">
+
+    <display-name>SDUST Study Room Booking</display-name>
+
+    <!-- Where the CSV files (users, rooms, bookings) are saved. It is outside the
+         deployed application, so the data survives a restart and a new WAR.
+         ${catalina.base} is Tomcat's folder. The first start copies WEB-INF/data there. -->
+    <context-param>
+        <param-name>dataDir</param-name>
+        <param-value>${catalina.base}/srb-data</param-value>
+    </context-param>
+
+    <!-- Read form fields and write pages as UTF-8 (names, Chinese text, the ¥ sign). -->
+    <request-character-encoding>UTF-8</request-character-encoding>
+    <response-character-encoding>UTF-8</response-character-encoding>
+
+    <!-- Login filter: protects My Bookings and the admin pages. -->
+    <filter>
+        <filter-name>AuthFilter</filter-name>
+        <filter-class>edu.sdust.srb.filter.AuthFilter</filter-class>
+        <init-param>
+            <param-name>adminPrefix</param-name>
+            <param-value>/admin</param-value>
+        </init-param>
+    </filter>
+    <filter-mapping>
+        <filter-name>AuthFilter</filter-name>
+        <url-pattern>/bookings</url-pattern>
+        <url-pattern>/admin</url-pattern>
+        <url-pattern>/admin/*</url-pattern>
+    </filter-mapping>
+
+    <!-- Session: ends after 30 minutes without a request; the id travels only in a cookie. -->
+    <session-config>
+        <session-timeout>30</session-timeout>
+        <cookie-config>
+            <http-only>true</http-only>
+        </cookie-config>
+        <tracking-mode>COOKIE</tracking-mode>
+    </session-config>
+
+    <!-- JSP pages: no scriptlets allowed anywhere, so all logic must use EL and JSTL. -->
+    <jsp-config>
+        <jsp-property-group>
+            <url-pattern>*.jsp</url-pattern>
+            <url-pattern>*.jspf</url-pattern>
+            <page-encoding>UTF-8</page-encoding>
+            <scripting-invalid>true</scripting-invalid>
+            <trim-directive-whitespaces>true</trim-directive-whitespaces>
+        </jsp-property-group>
+    </jsp-config>
+
+    <welcome-file-list>
+        <welcome-file>index.jsp</welcome-file>
+    </welcome-file-list>
+
+    <error-page>
+        <error-code>403</error-code>
+        <location>/WEB-INF/views/error.jsp</location>
+    </error-page>
+    <error-page>
+        <error-code>404</error-code>
+        <location>/WEB-INF/views/error.jsp</location>
+    </error-page>
+    <error-page>
+        <error-code>405</error-code>
+        <location>/WEB-INF/views/error.jsp</location>
+    </error-page>
+    <error-page>
+        <error-code>500</error-code>
+        <location>/WEB-INF/views/error.jsp</location>
+    </error-page>
+</web-app>

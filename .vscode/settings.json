@@ -1,0 +1,26 @@
+{
+  "liveServer.settings.port": 5501,
+
+  // Java (Red Hat "Language Support for Java"): this is a plain folder, not Maven/Gradle,
+  // so tell the extension where the sources are and which jars to compile against.
+  // Paths are relative to the folder opened in VS Code (WebApp-Final_Project).
+  "java.project.sourcePaths": ["study-room-booking/src"],
+  "java.project.outputPath": "study-room-booking/webapp/WEB-INF/classes",
+  "java.project.referencedLibraries": [
+    "tools/tomcat/lib/servlet-api.jar",
+    "tools/tomcat/lib/jsp-api.jar",
+    "tools/tomcat/lib/el-api.jar",
+    "study-room-booking/webapp/WEB-INF/lib/jakarta.servlet.jsp.jstl-api-3.0.0.jar",
+    "study-room-booking/webapp/WEB-INF/lib/jakarta.servlet.jsp.jstl-3.0.1.jar"
+  ],
+  "java.configuration.updateBuildConfiguration": "automatic",
+
+  "files.exclude": {
+    "**/.DS_Store": true,
+    "study-room-booking/webapp/WEB-INF/classes": true
+  },
+  "search.exclude": {
+    "tools/**": true,
+    "study-room-booking/dist/**": true
+  }
+}

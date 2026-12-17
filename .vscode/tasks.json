@@ -1,0 +1,32 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build WAR",
+      "type": "shell",
+      "command": "./build.sh",
+      "options": { "cwd": "${workspaceFolder}/study-room-booking" },
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "Build and deploy to Tomcat",
+      "type": "shell",
+      "command": "./build.sh deploy",
+      "options": { "cwd": "${workspaceFolder}/study-room-booking" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Start Tomcat",
+      "type": "shell",
+      "command": "${workspaceFolder}/tools/tomcat/bin/startup.sh",
+      "problemMatcher": []
+    },
+    {
+      "label": "Stop Tomcat",
+      "type": "shell",
+      "command": "${workspaceFolder}/tools/tomcat/bin/shutdown.sh",
+      "problemMatcher": []
+    }
+  ]
+}

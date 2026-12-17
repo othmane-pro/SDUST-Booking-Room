@@ -1,0 +1,9 @@
+id,name,type,building,floor,capacity,area,price,facilities,description,image,active
+A101,Quiet Booth A101,booth,Library,1,2,8,12,Wi-Fi;Sockets;Quiet zone,"A quiet booth beside the reading hall, made for focused individual study.",library-building.jpg,true
+A102,Group Room A102,group,Library,1,6,16,28,Whiteboard;Projector;Wi-Fi;Sockets;Air conditioning,"A bright discussion room next to the library reading hall, suitable for group study, project meetings and presentation practice.",student-library.jpg,true
+A205,Reading Nook A205,booth,Library,2,1,6,10,Desk lamp;Sockets;Quiet zone,A single-person nook on the second floor with a large desk and window light.,student-reading.jpg,true
+D301,Silent Study D301,booth,Library,3,2,10,10,Quiet zone;Wi-Fi,"A silent room on the top floor of the library. Phones on silent, please.",campus-gate.jpg,true
+B201,Seminar Room B201,seminar,Teaching Building B,2,12,30,55,Projector;Video call;Air conditioning;Whiteboard,"A seminar room with a conference table, projector and video-call kit for team projects and meetings.",campus-building.jpg,true
+B202,Focus Pod B202,booth,Teaching Building B,2,1,5,8,Desk lamp;Sockets,A compact single pod for exam revision between classes.,student-reading.jpg,true
+C105,Discussion Room C105,group,Teaching Building C,1,8,20,32,Whiteboard;TV screen;Wi-Fi,A ground-floor room with a large TV screen for sharing laptops in group work.,campus-spring.jpg,true
+C210,Seminar Room C210,seminar,Teaching Building C,2,16,40,60,Projector;Whiteboard;Air conditioning;Video call,"The largest bookable room, used for club meetings and thesis defence practice.",library-building.jpg,true

@@ -1,0 +1,25 @@
+<%@ page pageEncoding="UTF-8" %>
+<%-- One room card. Pulled in with the static include directive inside a
+     <c:forEach var="r">, so it can use the loop variable "r" directly. --%>
+<article class="card" data-room="${r.id}" data-type="${r.type}" data-price="${r.price}" data-capacity="${r.capacity}">
+  <div class="thumb" style="background-image:url('${ctx}/images/${r.image}')">
+    <c:set var="free" value="${freeToday[r.id]}"/>
+    <c:choose>
+      <c:when test="${free == 0}"><span class="status busy">No slots left today</span></c:when>
+      <c:when test="${free le 3}"><span class="status few">${free} h left today</span></c:when>
+      <c:otherwise><span class="status">Available today</span></c:otherwise>
+    </c:choose>
+    <span class="type">${r.typeLabel}</span>
+  </div>
+  <div class="body">
+    <h3><c:out value="${r.name}"/></h3>
+    <p class="meta">📍 <c:out value="${r.location}"/><br>👥 ${r.area} m² · up to ${r.capacity}${r.capacity == 1 ? ' person' : ' people'}</p>
+    <ul class="features">
+      <c:forEach var="f" items="${r.facilities}" end="2"><li><c:out value="${f}"/></li></c:forEach>
+    </ul>
+    <div class="foot">
+      <p class="price">¥${r.price} <span>/ hour</span></p>
+      <a class="btn small" href="${ctx}/room?id=${r.id}">Details &amp; book</a>
+    </div>
+  </div>
+</article>
